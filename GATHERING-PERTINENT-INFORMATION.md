@@ -25,8 +25,8 @@
 |8| | Arduino 2650, Nema 17 stepper motor, Stepper driver A4988, display | 3D printed parts, bearings, threaded rod | Bevel gear mechanism |https://youtu.be/nJKxa9mhLuI |
 |9| | Arduino UNO, 0.96" OLED display, encoder knob, DC motor, servo motor, L23D IC, photoelectric speed sensor | clamps, pulley | |https://youtu.be/tsxu_KMYnTs
 |10| Pranav G Bhat |servo meter,lcd display,stepper motor,777 Dc motor|nuts,bolts,rods,clips,belt drive|
-|11|
-|12|
+|11|https://youtu.be/46rbpPwqelY
+|12|https://youtu.be/GBbT6FhckXM
 |13| Yashawant Danaraddi |load cell,tension controller|tension rollers,brakes|Tension control system|https://youtu.be/0GKzflZgbDI
 |14||dc motor|roller|traverse winding theory |https://youtu.be/Fv-2Yl2A_KE
 |15|
