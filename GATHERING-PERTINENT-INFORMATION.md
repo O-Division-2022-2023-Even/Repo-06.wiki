@@ -28,5 +28,5 @@
 |11|
 |12|
 |13| Yashawant Danaraddi |load cell,tension controller|tension rollers,brakes|Tension control system|https://youtu.be/0GKzflZgbDI
-|14||dc motor|roller|traverse roll system |https://youtu.be/Fv-2Yl2A_KE
+|14||dc motor|roller|traverse winding theory |https://youtu.be/Fv-2Yl2A_KE
 |15|
