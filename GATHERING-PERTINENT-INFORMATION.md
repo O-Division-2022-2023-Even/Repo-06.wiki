@@ -27,6 +27,6 @@
 |10| Pranav G Bhat |
 |11|
 |12|
-|13| Yashawant Danaraddi |https://youtu.be/tsxu_KMYnTs
+|13| Yashawant Danaraddi |load cell,tension controller|nuts , bolts|Tension control system|https://youtu.be/0GKzflZgbDI
 |14|
 |15|
