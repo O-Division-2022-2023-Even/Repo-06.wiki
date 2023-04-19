@@ -7,7 +7,8 @@
 
 
 
-![image](https://www.google.com/imgres?imgurl=https%3A%2F%2Fuser-images.githubusercontent.com%2F19898602%2F172772061-32589e9d-f3cb-4176-aed3-2ebb95235651.png&tbnid=zYdxb84TzKa_XM&vet=1&imgrefurl=https%3A%2F%2Fhackaday.io%2Fproject%2F185816-diy-thread-winding-machine&docid=Z-dFO4EwQjTg2M&w=1280&h=720&hl=en-US&source=sh%2Fx%2Fim)
+![image](https://user-images.githubusercontent.com/130661956/233048147-e04c5a27-50a0-4bb3-8da1-8628030b2411.png)
+
 
 
 
