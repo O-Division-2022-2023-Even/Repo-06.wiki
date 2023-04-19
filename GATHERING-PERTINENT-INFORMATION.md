@@ -27,6 +27,6 @@
 |10| Pranav G Bhat |
 |11|
 |12|
-|13| Yashawant Danaraddi |load cell,tension controller|nuts , bolts|Tension control system|https://youtu.be/0GKzflZgbDI
+|13| Yashawant Danaraddi |load cell,tension controller|brakes,brakes|Tension control system|https://youtu.be/0GKzflZgbDI
 |14||dc motor|roller|traverse roll system |https://youtu.be/Fv-2Yl2A_KE
 |15|
