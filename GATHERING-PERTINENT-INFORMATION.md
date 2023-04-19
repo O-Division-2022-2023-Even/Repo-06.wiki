@@ -18,7 +18,7 @@
 |1| Spoorthi B | Arduino, Multipurpose PCB, 2 Stepper motor | | | https://youtu.be/CWu26Ys8zlI | 
 |2| | Arduino UNO, Photoelectric Speed Sensor, Servo Motor, DC Motor | | | https://youtu.be/tsxu_KMYnTs | 
 |3| | AVR microcontroller, LCD, Opto-interrupt Sensor, DC Motor || Close Loop Control System | https://www.engineersgarage.com/dc-motor-speed-and-rotation-control/
-|4| Uday K |
+|4| Uday K | DC Motor, ZigBee, Sensor IR Sensor, Vibration Sensor, Proximity Sensor|| I/O Ports, Port A And Tris A Register, Port B And Tris B Register|| Pre defined value based, Proximity sensor based||file:///C:/Users/HP/Downloads/automaticthreadwindingmachine.pdf|
 |5|
 |6|
 |7| Ankita Angadi |DC motor, LED screen, stepper motor, rotatory encoder, Arduino, stepper driver | nuts, bolts, pulley, bearings, clamps, belt drive | Belt drive mechanism| https://youtu.be/QKXp0W79DrQ |
