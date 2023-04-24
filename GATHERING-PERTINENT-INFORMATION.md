@@ -20,7 +20,7 @@
 |2| | Arduino UNO, Photoelectric Speed Sensor, Servo Motor, DC Motor | | | https://youtu.be/tsxu_KMYnTs | 
 |3| | AVR microcontroller, LCD, Opto-interrupt Sensor, DC Motor || Close Loop Control System | https://www.engineersgarage.com/dc-motor-speed-and-rotation-control/
 |4| Uday K | DC Motor, ZigBee, Sensor IR Sensor, Vibration Sensor, Proximity Sensor | I/O Ports, Port A And Tris A Register, Port B And Tris B Register| Pre defined value based, Proximity sensor based|file:/[//C:/Users/HP/Downloads/automaticthreadwindingmachine.pdf](https://www.researchgate.net/publication/315994900_Automatic_Thread_Winding_Machine_using_Embedded_System)|
-|5| | 775 DC Motor liner rails, HMI Optical Encoder,nema 17 stepper motor, 5mm ID bearings Custom PCB, CNC router machine | timing belt 6mm, timing pulley 6mm, profile Nextion 20 x 20, 6mm acrylic sheet|*  pull-up resistor, *conveyer belt, *Optical Rotary Encoder | |https://hackaday.io/project/185816-diy-thread-winding-machine/details|
+|5| | 775 DC Motor liner rails, HMI Optical Encoder,nema 17 stepper motor, 5mm ID bearings Custom PCB, CNC router machine | timing belt 6mm, timing pulley 6mm, profile Nextion 20 x 20, 6mm acrylic sheet|*  pull-up resistor, *conveyer belt, *Optical Rotary Encoder|https://hackaday.io/project/185816-diy-thread-winding-machine/details|
 |6|
 |7| Ankita Angadi |DC motor, LED screen, stepper motor, rotatory encoder, Arduino, stepper driver | nuts, bolts, pulley, bearings, clamps, belt drive | Belt drive mechanism| https://youtu.be/QKXp0W79DrQ |
 |8| | Arduino 2650, Nema 17 stepper motor, Stepper driver A4988, display | 3D printed parts, bearings, threaded rod | Bevel gear mechanism |https://youtu.be/nJKxa9mhLuI |
