@@ -16,9 +16,9 @@
 
 | Sl.No | Student Name | Electronics Components used | Mechanical Components used | Mechanism/WorkingPrinciple Identified | Links |
 |-------|--------------|-----------------------------|----------------------------|---------------------------------------|-------|
-|1| Spoorthi B | Arduino, Multipurpose PCB, 2 Stepper motor | bearings, nuts, bolts, pulley, belt drive| | https://youtu.be/CWu26Ys8zlI | 
-|2| | Arduino UNO, Photoelectric Speed Sensor, Servo Motor, DC Motor | | | https://youtu.be/tsxu_KMYnTs | 
-|3| | AVR microcontroller, LCD, Opto-interrupt Sensor, DC Motor || Close Loop Control System | https://www.engineersgarage.com/dc-motor-speed-and-rotation-control/
+|1| Spoorthi B | Arduino, Multipurpose PCB, 2 Stepper motor | bearings, nuts, bolts, pulley, belt drive| Belt drive mechanism | https://youtu.be/CWu26Ys8zlI | 
+|2| | Arduino UNO, Photoelectric Speed Sensor, Servo Motor, DC Motor | nuts, bolts, rods, clips | | https://youtu.be/tsxu_KMYnTs | 
+|3| | AVR microcontroller, LCD, Opto-interrupt Sensor, DC Motor | | Close Loop Control System | https://www.engineersgarage.com/dc-motor-speed-and-rotation-control/
 |4| Uday K | DC Motor, ZigBee, Sensor IR Sensor, Vibration Sensor, Proximity Sensor | I/O Ports, Port A And Tris A Register, Port B And Tris B Register| Pre defined value based, Proximity sensor based|file:/[//C:/Users/HP/Downloads/automaticthreadwindingmachine.pdf](https://www.researchgate.net/publication/315994900_Automatic_Thread_Winding_Machine_using_Embedded_System)|
 |5| | 775 DC Motor liner rails, HMI Optical Encoder,nema 17 stepper motor, 5mm ID bearings Custom PCB, CNC router machine | timing belt 6mm, timing pulley 6mm, profile Nextion 20 x 20, 6mm acrylic sheet|*  pull-up resistor, *conveyer belt, *Optical Rotary Encoder|https://hackaday.io/project/185816-diy-thread-winding-machine/details|
 |6|| MSP430 microcontroller, TEXAS LAB, Nema17 stepper motor, DC Motor, 16x2 LCD, L293d Motor Driver, SG90 Servo Motor, 5v 2a Adapter|Msp430g2 development board, A4988 stepper driver,| |https://ijirt.org/master/publishedpaper/IJIRT155648_PAPER.pdf|
