@@ -18,13 +18,14 @@ ACTIVITY 3 : MORPHOLOGICAL CHART
 
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1| | | | | 
-|2| | | | |
-|3| | | | |
-|4| | | | |
-|5| | | | |
-|6| | | | |
-|7| | | | |
-|8| | | | |
-|9| | | | |
-|10| | | | |
+|1|Movement of thread | | | | 
+|2|Lock the thread before wind | | | |
+|3|Set the number of turns to be winded | | | |
+|4|Cutting the thread after completion of winding | | | |
+|5|Storing of empty reels | | | |
+|6|Placing of reel for winding | | | |
+|7|Rotation of object that should be winded. | | | |
+|8|Starting indicator of the winding | | | |
+|9|Indication for refilling of the thread | | | |
+|10|After completion of winding, object need to be moved safely | | | |
+|11|Switching on and off of machine| | | |
