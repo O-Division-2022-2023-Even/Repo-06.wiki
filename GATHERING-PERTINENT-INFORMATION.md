@@ -37,12 +37,12 @@ PROBLEM DEFINITION
 
 |SI No.|Questions|Answers|Objective|Function|Constraint|
 |------|---------|-------|---------|--------|----------|
-|1| | | | | | 
-|2| | | | | |
-|3| | | | | |
-|4| | | | | |
-|5| | | | | |
-|6| | | | | |
+|1|Which type of material is to be wound?|It should wind thread| | | | 
+|2|How much space is available for the machine?|It's size should be less than 2 cubic feet| | | |
+|3|What should be the weight of the machine?|It's weight should be less than 5kg| | | |
+|4|What is your budget regarding machine?| | | | |
+|5|Do you need automatic or mannual machine?| | | | |
+|6|What special features do you desire from machine?| | | | |
 |7| | | | | |
 |8| | | | | |
 |9| | | | | |
