@@ -12,3 +12,10 @@
 |8| | | |
 |9| | | |
 |10| | | |
+
+
+ACTIVITY 3 : MORPHOLOGICAL CHART
+
+|Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|----------|------------|-------|-------|-------|-------|
+|1| | | | | |
