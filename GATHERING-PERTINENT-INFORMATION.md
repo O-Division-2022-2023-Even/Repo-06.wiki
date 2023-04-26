@@ -31,3 +31,22 @@
 |13| Yashawant Danaraddi |load cell,tension controller|tension rollers,brakes|Tension control system|https://youtu.be/0GKzflZgbDI
 |14||dc motor|roller|traverse winding theory |https://youtu.be/Fv-2Yl2A_KE
 |15|
+
+
+|SI No.|Questions|Answers|Objective|Function|Constraint|
+|------|---------|-------|---------|--------|----------|
+|1| | | | | | 
+|2| | | | | |
+|3| | | | | |
+|4| | | | | |
+|5| | | | | |
+|6| | | | | |
+|7| | | | | |
+|8| | | | | |
+|9| | | | | |
+|10| | | | | |
+|11| | | | | |
+|12| | | | | |
+|13| | | | | |
+|14| | | | | |
+|15| | | | | |
