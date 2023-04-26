@@ -18,14 +18,14 @@ ACTIVITY 3 : MORPHOLOGICAL CHART
 
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1|Movement of thread | | | | 
-|2|Lock the thread before wind | | | |
-|3|Set the number of turns to be winded | | | |
-|4|Cutting the thread after completion of winding | | | |
+|1|Movement of thread |DC-motor | Servo motor|Stepper motor | Manually
+|2|Lock the thread before wind |By clip |Manually | |
+|3|Set the number of turns to be winded |Number system |Arduino board |mobile application |
+|4|Cutting the thread after completion of winding |Blade | Cutter|Scissor |
 |5|Storing of empty reels | | | |
 |6|Placing of reel for winding | | | |
-|7|Rotation of object that should be winded. | | | |
-|8|Starting indicator of the winding | | | |
-|9|Indication for refilling of the thread | | | |
-|10|After completion of winding, object need to be moved safely | | | |
-|11|Switching on and off of machine| | | |
+|7|Rotation of object that should be winded. |By normal dc motor | By pulling the thread|Conveyor belt |Bevel gear
+|8|Starting indicator of the winding |Buzzer |Speaker |LED bulb |Displaying on LCD
+|9|Indication for refilling of the thread |Buzzer |Speaker |By red light |Machine off
+|10|After completion of winding, object need to be moved safely |By normal dc motor |By stepper motor |By manually |By servo motor
+|11|Switching on and off of machine|By auridino |By switch |By manually |Through mobile app
