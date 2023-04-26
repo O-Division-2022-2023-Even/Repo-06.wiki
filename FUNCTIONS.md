@@ -28,4 +28,20 @@ ACTIVITY 3 : MORPHOLOGICAL CHART
 |8|Starting indicator of the winding |Buzzer |Speaker |LED bulb |Displaying on LCD
 |9|Indication for refilling of the thread |Buzzer |Speaker |By red light |Machine off
 |10|After completion of winding, object need to be moved safely |By normal dc motor |By stepper motor |By manually |By servo motor
-|11|Switching on and off of machine|By auridino |By switch |By manually |Through mobile app
+|11|Switching on and off of machine|By auridino |By switch |By manually |Through mobile app|
+
+
+ACTIVITY 4 : 
+SELECTION OF MEANS FOR EACH CONCEPTS
+| Subfuctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-------------|-----------|-----------|-----------|-----------|
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
