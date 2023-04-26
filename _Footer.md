@@ -7,7 +7,7 @@ making of automatic  winding machine.
 ### 1.1 Question and answer
 
 |Sl.No|Questions|Answer|Objective/Function/Constraint
-|-----|------------------|---------------------|-------------------|
+|--|---------|---------------------|-------------------------------------|
 |1||||
 |2||||
 |3||||
